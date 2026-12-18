@@ -1,204 +1,312 @@
-# 🚰 Correlation Mapping of Sanitation Access and Public Health Outcomes in Tamil Nadu
+<p align="center">
+  <img src="assets/readme/banner.png" alt="Sanitation and public health correlation mapping banner" width="100%">
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://ieeexplore.ieee.org/document/11508588"><img src="https://img.shields.io/badge/IEEE%20Xplore-Published-00629B?logo=ieee&logoColor=white" alt="IEEE Xplore"></a>
+  <img src="https://img.shields.io/badge/ICACA-2026-red" alt="ICACA 2026">
+  <img src="https://img.shields.io/badge/Python-Data%20Analysis-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/GIS-Spatial%20Analysis-2ea44f" alt="GIS">
+  <img src="https://img.shields.io/badge/Research-Public%20Health-blue" alt="Public health">
+  <img src="https://img.shields.io/badge/Status-Completed-success" alt="Completed">
+</p>
 
-![Research](https://img.shields.io/badge/Research-Public%20Health-blue)
-![GIS](https://img.shields.io/badge/GIS-Spatial%20Analysis-green)
-![Python](https://img.shields.io/badge/Python-Data%20Analysis-yellow)
-![IEEE](https://img.shields.io/badge/Conference-IEEE-red)
-![Status](https://img.shields.io/badge/Status-Completed-success)
+<h3 align="center">🚰 A data-driven, district-level study of how sanitation access shapes public health across Tamil Nadu.</h3>
 
-### 📍 A Data-Driven Study of Sanitation Infrastructure and Public Health Outcomes Across Tamil Nadu Districts
+---
 
-</div>
+## 📌 Table of contents
+
+- [📖 Overview](#-overview)
+- [🏆 Publication](#-publication)
+- [🎯 Research objectives](#-research-objectives)
+- [❓ Problem statement](#-problem-statement)
+- [🏗️ Research architecture](#️-research-architecture)
+- [🔬 Methodology](#-methodology)
+- [📊 Key findings](#-key-findings)
+- [🗺️ Visualizations](#️-visualizations)
+- [📌 Policy recommendations](#-policy-recommendations)
+- [🛠️ Tech stack](#️-tech-stack)
+- [📂 Project structure](#-project-structure)
+- [⚙️ Getting started](#️-getting-started)
+- [🔮 Future work](#-future-work)
+- [👥 Authors](#-authors)
 
 ---
 
 ## 📖 Overview
 
-Access to proper sanitation is a critical determinant of public health, environmental sustainability, and social well-being. Despite major improvements under initiatives such as the **Swachh Bharat Mission (SBM)**, disparities in sanitation infrastructure and usage continue to influence health outcomes across regions.
+Access to proper sanitation is a critical driver of public health, environmental sustainability and social well-being. Under initiatives such as the **Swachh Bharat Mission (SBM)**, India has transformed its sanitation infrastructure – and this study measures how that progress connects to real health outcomes across the districts of Tamil Nadu.
 
-This research investigates the relationship between **sanitation access** and **public health indicators** across districts of Tamil Nadu using:
+The research combines four complementary lenses:
 
-* 📊 Statistical Analysis
-* 🗺️ Geographic Information Systems (GIS)
-* 📈 Correlation Analysis
-* 🤖 Data-Driven Modelling
+| | Approach | What it delivers |
+|:---:|---|---|
+| 📊 | **Statistical analysis** | District-level comparisons and trends |
+| 🔗 | **Correlation analysis** | Strength of links between sanitation and health indicators |
+| 📉 | **Regression modelling** | Combined effect of sanitation, literacy and income |
+| 🗺️ | **GIS mapping** | Spatial hotspots and regional patterns |
 
-The study aims to identify spatial and statistical patterns that can support policymakers in designing more effective sanitation and healthcare interventions.
-
----
-
-## 🎯 Research Objectives
-
-* Analyze sanitation accessibility across districts of Tamil Nadu.
-* Evaluate the relationship between sanitation access and public health outcomes.
-* Identify regional patterns through GIS-based mapping.
-* Perform correlation and regression analysis on sanitation and health indicators.
-* Generate evidence-based insights for policy formulation.
+The result is an evidence base that helps policymakers target sanitation and healthcare interventions where they matter most.
 
 ---
 
-## ❓ Problem Statement
+## 🏆 Publication
 
-Although Tamil Nadu has made significant progress in sanitation infrastructure development, many regions continue to experience:
+> 🎉 **Presented at the IEEE International Conference on Advances in Computer Applications (ICACA 2026), March 2026, and published in the IEEE Xplore Digital Library after peer review.**
 
-* Unequal sanitation access
-* Open defecation practices
-* Waterborne disease prevalence
-* Infant mortality concerns
-* Socio-economic disparities affecting sanitation adoption
-
-Understanding these relationships is essential for creating targeted and sustainable public health interventions.
-
----
-
-## ✨ Key Features
-
-### 📊 Statistical Analysis
-
-* Pearson Correlation Analysis
-* Multiple Linear Regression
-* Trend Analysis
-* Comparative District-Level Analysis
-
-### 🗺️ GIS-Based Spatial Analysis
-
-* Sanitation Coverage Mapping
-* Health Outcome Visualization
-* Regional Vulnerability Assessment
-* District-Level Hotspot Identification
-
-### 📈 Data Visualization
-
-* Correlation Heatmaps
-* GIS Maps
-* Bar Charts
-* Trend Graphs
-* Comparative Analysis Plots
-
-### 📑 Policy Insights
-
-* Infrastructure Assessment
-* Public Health Evaluation
-* Sanitation Usage Analysis
-* Strategic Recommendations
+| Item | Details |
+|---|---|
+| 🏛️ Conference | IEEE International Conference on Advances in Computer Applications (ICACA 2026) |
+| 🎤 Presented | March 2026 |
+| 📚 Published in | IEEE Xplore Digital Library |
+| 🖨️ Publisher | IEEE |
+| 🧭 Research area | Public Health Analytics · GIS · Data Science · Spatial Analysis |
+| 🔗 Paper | [ieeexplore.ieee.org/document/11508588](https://ieeexplore.ieee.org/document/11508588) |
 
 ---
 
-## 🏗️ Methodology
+## 🎯 Research objectives
 
-### 1️⃣ Data Collection
-
-Data was gathered from official government and public health sources including:
-
-* National Family Health Survey (NFHS)
-* Swachh Bharat Mission (SBM)
-* Census Data
-* District Health Reports
-* Tamil Nadu Government Open Data Portal
+1. 🚽 **Analyse** sanitation accessibility across Tamil Nadu districts.
+2. 🔗 **Evaluate** the relationship between sanitation access and public health outcomes.
+3. 🗺️ **Identify** regional patterns through GIS-based mapping.
+4. 📉 **Quantify** effects with correlation and multiple regression analysis.
+5. 📑 **Generate** evidence-based insights for policy formulation.
 
 ---
 
-### 2️⃣ Data Preprocessing
+## ❓ Problem statement
 
-The collected datasets were processed through:
+Tamil Nadu has made major progress in sanitation infrastructure, yet health outcomes still vary between districts. This study examines the factors behind that variation:
 
-* Data Cleaning
-* Missing Value Handling
-* Data Standardization
-* Dataset Integration
-* Feature Validation
+- 🚻 Unequal sanitation access between regions
+- 🌾 Persistence of open defecation practices
+- 💧 Prevalence of waterborne disease
+- 👶 Infant mortality patterns
+- 💰 Socio-economic factors that shape sanitation adoption
 
----
-
-### 3️⃣ Statistical Analysis
-
-#### 🔗 Pearson Correlation Analysis
-
-Used to evaluate relationships between:
-
-* Sanitation Coverage
-* Open Defecation Rates
-* Infant Mortality Rates
-* Waterborne Disease Incidence
-
-#### 📉 Multiple Linear Regression
-
-Regression models were developed to assess the influence of:
-
-* Sanitation Coverage
-* Literacy Rate
-* Income Level
-
-on public health outcomes.
+Understanding these links is the foundation for targeted, sustainable public health action.
 
 ---
 
-### 4️⃣ GIS Analysis
+## 🏗️ Research architecture
 
-GIS techniques were employed to:
+```mermaid
+flowchart LR
+    subgraph SRC["📥 Data sources"]
+        A1["NFHS<br/>health survey"]
+        A2["Swachh Bharat<br/>Mission"]
+        A3["Census<br/>data"]
+        A4["District health<br/>reports"]
+        A5["TN Open Data<br/>Portal"]
+    end
 
-* Map district-level sanitation coverage
-* Identify vulnerable regions
-* Visualize health disparities
-* Support targeted intervention planning
+    subgraph PREP["🧹 Preprocessing"]
+        B["Cleaning · missing values<br/>standardisation · integration<br/>feature validation"]
+    end
+
+    subgraph ANALYSIS["🔬 Analysis"]
+        C1["🔗 Pearson<br/>correlation"]
+        C2["📉 Multiple linear<br/>regression"]
+        C3["🗺️ GIS spatial<br/>mapping"]
+        C4["📈 Trend &<br/>district comparison"]
+    end
+
+    subgraph OUT["📑 Outputs"]
+        D1["Correlation heatmaps<br/>& charts"]
+        D2["District hotspot<br/>maps"]
+        D3["Policy<br/>recommendations"]
+    end
+
+    A1 & A2 & A3 & A4 & A5 --> B
+    B --> C1 & C2 & C3 & C4
+    C1 & C4 --> D1
+    C3 --> D2
+    C1 & C2 & C3 --> D3
+
+    style SRC fill:#eef6ff,stroke:#257de0
+    style PREP fill:#fff8e6,stroke:#f2a600
+    style ANALYSIS fill:#fff4ec,stroke:#f47230
+    style OUT fill:#ecfbf5,stroke:#00b894
+```
 
 ---
 
-## 🛠️ Technologies Used
+## 🔬 Methodology
 
-| Technology                   | Purpose                    |
-| ---------------------------- | -------------------------- |
-| Python                       | Data Processing & Analysis |
-| GIS Tools                    | Spatial Mapping            |
-| Statistical Methods          | Correlation & Regression   |
-| Data Visualization Libraries | Charts & Graphs            |
-| Microsoft Excel              | Dataset Preparation        |
+```mermaid
+flowchart TB
+    S1["1️⃣ Data collection<br/>5 official government & health sources"] --> S2["2️⃣ Data preprocessing<br/>clean · impute · standardise · merge"]
+    S2 --> S3["3️⃣ Statistical analysis<br/>Pearson correlation + multiple regression"]
+    S3 --> S4["4️⃣ GIS analysis<br/>district maps · vulnerability · hotspots"]
+    S4 --> S5["5️⃣ Insights<br/>findings + policy recommendations"]
+    S5 --> S6["🏆 IEEE ICACA 2026<br/>presentation & publication"]
+
+    classDef step fill:#eef6ff,stroke:#257de0,color:#191919
+    classDef done fill:#ecfbf5,stroke:#00b894,color:#191919
+    class S1,S2,S3,S4,S5 step
+    class S6 done
+```
+
+### 1️⃣ Data collection
+Data was gathered from official government and public health sources:
+
+| Source | Contribution |
+|---|---|
+| 🏥 National Family Health Survey (NFHS) | Health and sanitation indicators |
+| 🚽 Swachh Bharat Mission (SBM) | Toilet coverage and usage |
+| 👪 Census of India | Population, literacy and household data |
+| 📋 District Health Reports | Infant mortality and disease incidence |
+| 🌐 Tamil Nadu Government Open Data Portal | District-level supporting data |
+
+### 2️⃣ Data preprocessing
+🧹 Data cleaning → 🩹 missing-value handling → 📏 standardisation → 🔗 dataset integration → ✅ feature validation
+
+### 3️⃣ Statistical analysis
+
+**🔗 Pearson correlation** between:
+
+```mermaid
+flowchart LR
+    SC["🚽 Sanitation coverage"] --- OD["🌾 Open defecation rate"]
+    SC --- IMR["👶 Infant mortality rate"]
+    SC --- WD["💧 Waterborne disease incidence"]
+    OD --- IMR
+    OD --- WD
+```
+
+**📉 Multiple linear regression** modelling the combined influence of:
+
+```mermaid
+flowchart LR
+    X1["🚽 Sanitation coverage"] --> Y["🏥 Public health<br/>outcomes"]
+    X2["📚 Literacy rate"] --> Y
+    X3["💰 Income level"] --> Y
+```
+
+### 4️⃣ GIS analysis
+- 🗺️ Mapping district-level sanitation coverage
+- ⚠️ Identifying vulnerable regions
+- 🎨 Visualising health disparities
+- 🎯 Supporting targeted intervention planning
 
 ---
 
-## 📂 Project Structure
+## 📊 Key findings
+
+| | Finding |
+|:---:|---|
+| ✅ | **Sanitation drives health.** Improved sanitation coverage is associated with better public health outcomes. |
+| 👶 | **Lower infant mortality.** Districts with higher sanitation access generally report lower infant mortality rates. |
+| 🧠 | **Usage matters as much as infrastructure.** Behaviour change is the next lever beyond toilet construction. |
+| 📚 | **Socio-economic influence.** Literacy and income significantly shape sanitation adoption and usage. |
+| 🗺️ | **Clear spatial clusters.** GIS mapping pinpointed the district clusters where focused intervention will have the most impact. |
+
+---
+
+## 🗺️ Visualizations
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="visualizations/Correlation_Matrix.png" alt="Correlation matrix" width="100%"><br>
+      <b>🔗 Correlation matrix</b><br>
+      <sub>Relationships between sanitation indicators and health outcomes</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="visualizations/GIS_Correlation_Mapping.png" alt="GIS correlation mapping" width="100%"><br>
+      <b>🗺️ GIS correlation mapping</b><br>
+      <sub>District-level sanitation and health patterns</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="visualizations/District_Wise_Toilet_Coverage.png" alt="District-wise toilet coverage" width="100%"><br>
+      <b>🚽 District-wise toilet coverage</b><br>
+      <sub>Sanitation access across Tamil Nadu districts</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="visualizations/Toilet_Coverage_vs_IMR.png" alt="Toilet coverage versus infant mortality rate" width="100%"><br>
+      <b>👶 Toilet coverage vs infant mortality</b><br>
+      <sub>Sanitation infrastructure and health outcomes</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="visualizations/TamilNadu_Toilet_Coverage_Trend.png" alt="Tamil Nadu toilet coverage trend" width="100%"><br>
+      <b>📈 Toilet coverage trend</b><br>
+      <sub>State-wide progress over time</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="visualizations/Data_Analysis.png" alt="Data analysis overview" width="100%"><br>
+      <b>📊 Data analysis overview</b><br>
+      <sub>Summary of the analytical results</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📌 Policy recommendations
+
+| | Recommendation |
+|:---:|---|
+| 🚻 | **Focus beyond infrastructure** – prioritise sanitation *usage* and behaviour change alongside construction targets. |
+| 📚 | **Strengthen awareness programmes** – expand hygiene education and sanitation campaigns. |
+| 🏥 | **Integrate health & sanitation planning** – align healthcare initiatives with sanitation improvement programmes. |
+| 🛰️ | **Use GIS-based monitoring** – continuous spatial monitoring for resource allocation and intervention planning. |
+| 👩 | **Gender-sensitive sanitation** – design programmes around women's safety and accessibility. |
+
+```mermaid
+flowchart LR
+    A["🗺️ GIS identifies<br/>priority districts"] --> B["🚻 Targeted infrastructure<br/>+ behaviour change"]
+    B --> C["📚 Awareness &<br/>hygiene education"]
+    C --> D["🏥 Integrated health<br/>monitoring"]
+    D --> A
+```
+
+---
+
+## 🛠️ Tech stack
+
+| Layer | Tools |
+|---|---|
+| 🐍 Language | Python |
+| 📊 Data handling | pandas, NumPy, OpenPyXL, Microsoft Excel |
+| 📈 Statistics & modelling | SciPy, scikit-learn |
+| 🗺️ GIS & mapping | GeoPandas, Folium |
+| 🎨 Visualisation | Matplotlib, Seaborn, Plotly |
+| 📓 Environment | Jupyter Notebook |
+
+---
+
+## 📂 Project structure
 
 ```text
 Correlation-Mapping-Sanitation-TN/
-│
-├── README.md
-├── DATASET.md
-├── requirements.txt
-│
-├── datasets/
+├── 📘 README.md
+├── 📗 DATASET.md                      Dataset documentation
+├── 📋 requirements.txt
+├── 📦 datasets/
 │   ├── TamilNadu_38District_Dataset.xlsx
 │   ├── Expanded_Sanitation_Dataset.xlsx
 │   ├── TamilNadu_GIS_Ready.csv
 │   └── TamilNadu_ML_1000Records.csv
-│
-├── paper/
+├── 📄 paper/
 │   ├── MPCON_FINAL_IEEE.pdf
 │   └── IEEE_Correlation_Mapping_of_Sanitation_Access.pdf
-│
-├── presentation/
+├── 🎤 presentation/
 │   ├── Research_Paper_Presentation.pptx
 │   └── MPCON_FINAL_SCRIPT.pdf
-│
-├── code/
+├── 💻 code/
 │   └── codes.docx
-│
-├── visualizations/
-│   ├── Correlation_Matrix.png
-│   ├── District_Wise_Toilet_Coverage.png
-│   ├── GIS_Correlation_Mapping.png
-│   ├── Toilet_Coverage_vs_IMR.png
-│   ├── TamilNadu_Toilet_Coverage_Trend.png
-│   ├── Data_Analysis.png
-│   └── Table.png
-│
-├── results/
+├── 🎨 visualizations/                 Charts and GIS maps
+├── 📊 results/
 │   ├── Correlation_Analysis.md
 │   ├── GIS_Insights.md
 │   └── Findings.md
-│
-└── docs/
+└── 📝 docs/
     ├── Methodology.md
     ├── Future_Work.md
     └── References.md
@@ -206,162 +314,43 @@ Correlation-Mapping-Sanitation-TN/
 
 ---
 
-## 📊 Key Findings
+## ⚙️ Getting started
 
-### ✅ Positive Impact of Sanitation
-
-Improved sanitation coverage is associated with better public health outcomes.
-
-### ✅ Reduced Infant Mortality
-
-Districts with higher sanitation access generally report lower infant mortality rates.
-
-### ✅ Behavioral Challenges
-
-Open defecation remains a challenge despite reported sanitation coverage improvements.
-
-### ✅ Socio-Economic Influence
-
-Literacy and income significantly affect sanitation adoption and usage.
-
-### ✅ Spatial Disparities
-
-GIS mapping identified geographic clusters requiring focused interventions.
-
----
-
-## 🗺️ Sample Visualizations
-
-### Correlation Matrix
-
-> Examines relationships between sanitation indicators and public health outcomes.
-
-### GIS Correlation Mapping
-
-> Highlights district-level sanitation and health disparities.
-
-### District-Wise Toilet Coverage
-
-> Displays sanitation accessibility across Tamil Nadu districts.
-
-### Toilet Coverage vs Infant Mortality
-
-> Demonstrates the relationship between sanitation infrastructure and health outcomes.
-
----
-
-## 📌 Policy Recommendations
-
-### 🚻 Focus Beyond Infrastructure
-
-Emphasize sanitation usage and behavioral change rather than construction targets alone.
-
-### 📚 Strengthen Awareness Programs
-
-Promote hygiene education and sanitation awareness campaigns.
-
-### 🏥 Integrate Health & Sanitation Planning
-
-Align healthcare initiatives with sanitation improvement programs.
-
-### 🛰️ Utilize GIS-Based Monitoring
-
-Implement continuous spatial monitoring for resource allocation and intervention planning.
-
-### 👩 Gender-Sensitive Sanitation
-
-Develop sanitation programs that address women's safety and accessibility concerns.
-
----
-
-## ⚠️ Limitations
-
-* District-level aggregation may mask local variations.
-* Some datasets rely on self-reported survey responses.
-* Cross-sectional data limits causal inference.
-* Temporal differences exist across data sources.
-* GIS datasets may contain minor spatial inaccuracies.
-
----
-
-## 🔮 Future Work
-
-Future extensions of this research include:
-
-* Expanding analysis to other Indian states.
-* Developing AI-based predictive sanitation models.
-* Integrating climate and environmental indicators.
-* Conducting village-level GIS studies.
-* Performing longitudinal sanitation trend analysis.
-
----
-# ⚙️ Installation Guide
-
-This section explains how to set up the project environment and install all required dependencies for running the analysis, visualization, and GIS mapping workflows.
-
-## 📥 Clone the Repository
-
-Clone the repository to your local machine:
+**1️⃣ Clone the repository**
 
 ```bash
-git clone https://github.com/your-username/Correlation-Mapping-Sanitation-TN.git
+git clone https://github.com/<your-username>/Correlation-Mapping-Sanitation-TN.git
 cd Correlation-Mapping-Sanitation-TN
 ```
 
-## 🐍 Create a Virtual Environment (Recommended)
-
-Creating a virtual environment helps isolate project dependencies from your system-wide Python installation.
-
-### Windows
+**2️⃣ Create a virtual environment**
 
 ```bash
+# 🪟 Windows
 python -m venv venv
 venv\Scripts\activate
-```
 
-### Linux / macOS
-
-```bash
+# 🐧 Linux / 🍎 macOS
 python -m venv venv
 source venv/bin/activate
 ```
 
-## 📦 Install Dependencies
-
-Install all required Python libraries using the provided `requirements.txt` file:
+**3️⃣ Install dependencies**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## 🚀 Launch Jupyter Notebook
-
-Start Jupyter Notebook for data analysis and visualization:
+**4️⃣ Launch Jupyter** 🚀
 
 ```bash
 jupyter notebook
 ```
 
-# 📦 Python Dependencies
+<details>
+<summary>📋 <b>requirements.txt</b></summary>
 
-| Library | Purpose |
-|----------|----------|
-| Pandas | Data manipulation and analysis |
-| NumPy | Numerical computing and array operations |
-| Matplotlib | Data visualization and plotting |
-| Seaborn | Statistical visualization |
-| Scikit-Learn | Machine learning and regression analysis |
-| SciPy | Statistical computations and scientific analysis |
-| GeoPandas | Geospatial data processing and GIS analysis |
-| Folium | Interactive GIS mapping |
-| Plotly | Interactive charts and visualizations |
-| OpenPyXL | Reading and writing Excel files |
-| Jupyter | Interactive notebook environment |
-| Notebook | Notebook execution support |
-
-# 📋 requirements.txt
-
-```txt
+```text
 pandas>=2.0.0
 numpy>=1.24.0
 matplotlib>=3.8.0
@@ -375,101 +364,54 @@ openpyxl>=3.1.0
 jupyter>=1.0.0
 notebook>=7.0.0
 ```
+</details>
 
-# 🖥️ System Requirements
+<details>
+<summary>🖥️ <b>System requirements</b></summary>
 
 | Requirement | Specification |
-|-------------|---------------|
-| Python | Version 3.10 or higher |
-| RAM | Minimum 4 GB |
-| Storage | 500 MB free space |
-| Environment | Jupyter Notebook |
-| Operating System | Windows, Linux, or macOS |
+|---|---|
+| 🐍 Python | 3.10 or higher |
+| 🧠 RAM | 4 GB minimum |
+| 💾 Storage | 500 MB free |
+| 💻 OS | Windows, Linux or macOS |
 
-# 🔧 Verification
+> 💡 GeoPandas may need extra system packages on some operating systems.
+</details>
 
-Verify that the installation was successful by checking the installed packages:
-
-```bash
-pip list
-```
-
-You can also verify Python installation:
-
-```bash
-python --version
-```
-
-Expected output:
-
-```text
-Python 3.10+
-```
-
-# 📚 Additional Notes
-
-- A virtual environment is strongly recommended to avoid dependency conflicts.
-- GIS-related libraries such as GeoPandas may require additional system packages depending on the operating system.
-- All datasets used in this project are stored in the `datasets/` directory.
-- Visual outputs and GIS maps can be found in the `visualizations/` directory.
-- Refer to `DATASET.md` for detailed dataset documentation.
-
-# ✅ Environment Ready
-
-Once the dependencies are installed and Jupyter Notebook launches successfully, the project environment is ready for data analysis, statistical modeling, and GIS-based visualization.
-
-## 🎓 Conference Publication
-
-This research was prepared and presented as part of an IEEE conference submission focused on public health analytics, sanitation infrastructure assessment, and GIS-based spatial analysis.
-----
-# 📚 Conference Publication
-
-This research was successfully **presented at the IEEE International Conference on Advances in Computer Applications (ICACA 2026)** held in **March 2026**.
-
-Following peer review and acceptance, the paper was officially **published in the IEEE Xplore Digital Library**.
 ---
 
-### Publication Details
+## 🔮 Future work
 
-| Item | Details |
-|------|---------|
-| Conference | IEEE International Conference on Advances in Computer Applications (ICACA 2026) |
-| Presentation | March 2026 |
-| Publication | IEEE Xplore Digital Library |
-| Publisher | IEEE |
-| Research Area | Public Health Analytics • GIS • Data Science • Spatial Analysis |
----
+| | Next step |
+|:---:|---|
+| 🏘️ | **Village-level GIS studies** – move from district aggregates to finer-grained local analysis |
+| 📆 | **Longitudinal analysis** – track sanitation and health trends over multiple years to strengthen causal insight |
+| 🇮🇳 | **Expand to other Indian states** – compare patterns nationally |
+| 🌦️ | **Climate & environmental indicators** – add rainfall, groundwater and flood data |
+| 📱 | **Field-validated data** – complement survey responses with on-ground usage measurements |
+| 🛰️ | **Higher-precision spatial data** – refine district boundaries and geocoding |
+| 🔮 | **Predictive sanitation models** – forecast high-risk districts for proactive planning |
 
-### 📄 IEEE Xplore Publication
-
-🔗 https://ieeexplore.ieee.org/document/11508588
-
-If you find this research useful, please consider citing the published paper through IEEE Xplore.
 ---
 
 ## 👥 Authors
 
-* Dr. Deepalakshmi Rajendran
-* Mrs. M. Surya
-* Annie Darling Kanmani A
-* Dharun R
-* Isac Reegan G
-* Danish Sugarstan S
+| | |
+|---|---|
+| 👩‍🏫 **Dr. Deepalakshmi Rajendran** | 👩‍🏫 **Mrs. M. Surya** |
+| 👩‍💻 **Annie Darling Kanmani A** | 👨‍💻 **Dharun R** |
+| 👨‍💻 **Isac Reegan G** | 👨‍💻 **Danish Sugarstan S** |
 
 ---
 
 ## 📜 Citation
 
-If you use this work in your research, please cite the associated paper and acknowledge the authors.
+If this work supports your research, please cite the published paper via [IEEE Xplore](https://ieeexplore.ieee.org/document/11508588) and acknowledge the authors.
 
 ---
 
-## 🌟 Conclusion
-
-This study demonstrates a significant relationship between sanitation access and public health outcomes in Tamil Nadu. By combining statistical modelling with GIS-based spatial analysis, the research provides actionable insights that can support policymakers, public health officials, and researchers in developing more effective sanitation and healthcare strategies.
-
-<div align="center">
-
-### 🚰 Better Sanitation → ❤️ Better Health → 🌍 Better Communities
-
-</div>
+<p align="center">
+  <b>🚰 Better Sanitation → ❤️ Better Health → 🌍 Better Communities</b><br><br>
+  ⭐ If you found this research useful, consider giving the repository a star!
+</p>
